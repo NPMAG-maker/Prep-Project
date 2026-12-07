@@ -3,7 +3,7 @@
 | # | Problem | Topic | Status |
 |---|---|---|---|
 | Q1 | [Process a log of account commands](q01_account_commands.py) | Simulation, hash maps | Done |
-| Q2 | Group decision codes 0/1/2 in place | Two pointers | |
+| Q2 | [Group decision codes 0/1/2 in place](q02_partition_codes.py) | Two pointers | Done |
 | Q3 | Debug a cosine similarity endpoint | Debugging | |
 | Q4 | Fix a propensity bug with an AI assistant | Debugging | |
 | Q5 | IPS, SNIPS and doubly robust estimators | Off-policy evaluation | |
